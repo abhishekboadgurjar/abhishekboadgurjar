@@ -1,7 +1,8 @@
 <div align="center">
 
 
-<img width="1690" height="402" alt="ghgfhgfh" src="https://github.com/user-attachments/assets/d9d698d5-6cfa-49f4-8f35-c37f4a8da39b" />
+
+<img width="1686" height="334" alt="ghfghfghgf" src="https://github.com/user-attachments/assets/ccf73d33-443c-4c4d-8f1b-b7088b8e3fd1" />
 
 
 
@@ -15,9 +16,9 @@
 
 <div align="center">
   
-  [![Followers](https://img.shields.io/github/followers/abhishekboadgurjar?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/abhishekboadgurjar?tab=followers)
-  [![Stars](https://img.shields.io/github/stars/abhishekboadgurjar?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/abhishekboadgurjar?tab=repositories)
-  [![Profile Views](https://komarev.com/ghpvc/?username=abhishekboadgurjar&label=Profile%20Views&color=brightgreen&style=for-the-badge)](https://github.com/abhishekboadgurjar)
+  [![Followers](https://img.shields.io/github/followers/abhishekgurjarin?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/abhishekgurjarin?tab=followers)
+  [![Stars](https://img.shields.io/github/stars/abhishekgurjarin?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/abhishekgurjarin?tab=repositories)
+  [![Profile Views](https://komarev.com/ghpvc/?username=abhishekgurjarin&label=Profile%20Views&color=brightgreen&style=for-the-badge)](https://github.com/abhishekgurjarin)
   
 </div>
 
@@ -100,16 +101,16 @@ hobbies:
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=abhishekboadgurjar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=abhishekboadgurjar&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=abhishekgurjarin&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=abhishekgurjarin&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=abhishekboadgurjar&theme=tokyonight&hide_border=true&fire=DD2727&ring=5BCDEC&currStreakLabel=white" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=abhishekgurjarin&theme=tokyonight&hide_border=true&fire=DD2727&ring=5BCDEC&currStreakLabel=white" alt="GitHub Streak Stats" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abhishekboadgurjar&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=abhishekgurjarin&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&column=7" alt="GitHub Trophies" />
 </div>
 
 ---
@@ -119,7 +120,7 @@ hobbies:
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35"> Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekboadgurjar&custom_title=Contribution%20Graph&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area_color=bf91f3&area=true&hide_border=true&radius=10" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekgurjarin&custom_title=Contribution%20Graph&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area_color=bf91f3&area=true&hide_border=true&radius=10" alt="Contribution Graph" />
 </div>
 
 ---
@@ -130,19 +131,19 @@ hobbies:
 
 <div align="center">
   
-  <a href="https://abhishekboadgurjar.vercel.app/">
+  <a href="https://abhishekgurjar.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://abhishek-blog.onrender.com/">
     <img src="https://img.shields.io/badge/Blog-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Blog" />
   </a>
-  <a href="https://linkedin.com/in/abhishekboadgurjar">
+  <a href="https://linkedin.com/in/abhishekgurjarin">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://twitter.com/abhishekbgurjar">
+  <a href="https://twitter.com/abhishekgurjarin">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
-  <a href="https://instagram.com/abhishekboadgurjar">
+  <a href="https://instagram.com/abhishekgurjarin">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="https://www.leetcode.com/abhishekgurjar">
@@ -164,10 +165,10 @@ hobbies:
 
 | Project | Tech Stack | Demo | Code |
 |---------|------------|------|------|
-| **E-Commerce Platform** | React, Node.js, MongoDB | [🔗 Live Demo](https://abhishekboadgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekboadgurjar) |
-| **Task Management App** | Next.js, TypeScript, Prisma | [🔗 Live Demo](https://abhishekboadgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekboadgurjar) |
-| **Weather Dashboard** | React, API Integration | [🔗 Live Demo](https://abhishekboadgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekboadgurjar) |
-| **Portfolio Website** | Next.js, Tailwind CSS | [🔗 Live Demo](https://abhishekboadgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekboadgurjar) |
+| **E-Commerce Platform** | React, Node.js, MongoDB | [🔗 Live Demo](https://abhishekgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekgurjarin) |
+| **Task Management App** | Next.js, TypeScript, Prisma | [🔗 Live Demo](https://abhishekgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekgurjarin) |
+| **Weather Dashboard** | React, API Integration | [🔗 Live Demo](https://abhishekgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekgurjarin) |
+| **Portfolio Website** | Next.js, Tailwind CSS | [🔗 Live Demo](https://abhishekgurjar.vercel.app/) | [📂 GitHub](https://github.com/abhishekgurjarin) |
 
 </div>
 
@@ -230,7 +231,7 @@ abhishek.sayHi();
 <table>
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishekboadgurjar&repo=abhishekboadgurjar&theme=tokyonight&hide_border=true" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=abhishekgurjarin&repo=abhishekgurjarin&theme=tokyonight&hide_border=true" />
       <br />
       <strong>📚 50+ Projects Built</strong>
     </td>
@@ -283,7 +284,7 @@ Windows      █████░░░░░░░░░░░░░░░░░�
 
 <div align="center">
   
-  ![Snake animation](https://raw.githubusercontent.com/abhishekboadgurjar/abhishekboadgurjar/output/github-contribution-grid-snake-dark.svg)
+  ![Snake animation](https://raw.githubusercontent.com/abhishekgurjarin/abhishekgurjarin/output/github-contribution-grid-snake-dark.svg)
   
 </div>
 
@@ -306,7 +307,7 @@ Windows      █████░░░░░░░░░░░░░░░░░�
 
   ### 💡 Let's build something amazing together!
   
-  [![Let's Connect](https://img.shields.io/badge/Let's%20Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishekboadgurjar)
+  [![Let's Connect](https://img.shields.io/badge/Let's%20Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishekgurjarin)
   [![Email Me](https://img.shields.io/badge/Email%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhishekgurjarofcl@gmail.com)
   
 </div>
@@ -317,7 +318,7 @@ Windows      █████░░░░░░░░░░░░░░░░░�
   
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&fontSize=42&fontColor=fff&animation=twinkling" />
   
-  <h3>⭐ From <a href="https://github.com/abhishekboadgurjar">Abhishek Gurjar</a> with ❤️</h3>
+  <h3>⭐ From <a href="https://github.com/abhishekgurjarin">Abhishek Gurjar</a> with ❤️</h3>
   
   <p>
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=1000&color=36BCF7FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%F0%9F%98%8A;Let's+connect+and+collaborate!+%F0%9F%A4%9D;Happy+Coding!+%F0%9F%9A%80" alt="Closing Message" />
