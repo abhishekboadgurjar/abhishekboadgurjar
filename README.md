@@ -8,6 +8,7 @@ Full Stack Developer based in Bangalore, India. I build web and mobile apps with
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
+| **Boad AI** | Free AI chat, AI Twin and AI tools in Hindi, Hinglish and English | Next.js 16, TypeScript, Prisma, Neon Postgres | [Live](https://ai.boad.in) |
 | **SyncScribe** | Local-first collaborative document editor with offline sync and CRDT-based conflict resolution | Next.js 16, TypeScript, Yjs, Tiptap, PostgreSQL | [Live](https://syncscribe.boad.in) · [Code](https://github.com/abhishekboadgurjar/SyncScribe) |
 | **ContentOS** | AI platform for content creators, with multi-model orchestration | Next.js 16, TypeScript, Drizzle ORM, Neon Postgres | [Live](https://contentos.boad.in) · [Code](https://github.com/abhishekboadgurjar/ContentOS) |
 | **TradingX** | Real-time stock trading platform for web and mobile | React, Node.js, React Native, MongoDB | [Code](https://github.com/abhishekboadgurjar/TradingX) |
